@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-perpetuus.perpetuusTrigger",
+	"nodeVersion": "2.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/perpetuuscrm/n8n-nodes-perpetuus#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/perpetuuscrm/n8n-nodes-perpetuus#readme"
+			}
+		]
+	}
+}
